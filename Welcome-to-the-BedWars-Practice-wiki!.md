@@ -1,4 +1,3 @@
-# Welcome to the BedWars Practice wiki!
 Here you will find everything you'll need to setup the plugin and use the API!
 
 # Supported server versions
