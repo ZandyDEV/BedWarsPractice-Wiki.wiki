@@ -7,20 +7,6 @@ Here you will find everything you'll need to setup the plugin and use the API!
  - 1.17.1 **(v1_17_R1)**
  - 1.18.1 **(v1_18_R1)**
 
-#### How to setup BedWars Practice plugin
- - Setup practice lobby
- - Creating a practice schematic
- - Setting up a practice configuration
+# [BedWars Practice Setup](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/BedWars-Practice-setup)
 
-#### How to use the BedWars Practice API
- - [Hooking into BedWars Practice API]()
- - [BedWarsPracticeAPI Instance]()
- - Create a practice session via the API
-   - [Bridging]()
-   - [MLG]()
-   - [Fireball/TNT Jumping]()
-- Practice Events
-   - [PlayerLanguageChangeEvent]()
-   - [PracticeJoinEvent]()
-   - [PracticeQuitEvent]()
-   - [PracticeFinishEvent]()
+# [BedWars Practice API Documentation](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/BedWars-Practice-API)
