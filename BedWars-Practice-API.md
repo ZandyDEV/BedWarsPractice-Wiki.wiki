@@ -1,0 +1,12 @@
+# Here you will find the API documentation
+ - [Hooking into BedWars Practice API]()
+ - [BedWarsPracticeAPI Instance]()
+ - Create a practice session via the API
+   - [Bridging]()
+   - [MLG]()
+   - [Fireball/TNT Jumping]()
+- Practice Events
+   - [PlayerLanguageChangeEvent]()
+   - [PracticeJoinEvent]()
+   - [PracticeQuitEvent]()
+   - [PracticeFinishEvent]()
