@@ -1,5 +1,3 @@
-# Part 3. Setting up a practice configuration
-
 ### Steps:
 Start the schematic setup by using **`/bwpa setup set <schematic name>`**  
 `Execution example:` **`/bwpa setup set MLG`**
