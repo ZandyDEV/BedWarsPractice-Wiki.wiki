@@ -19,3 +19,5 @@
    - [PracticeJoinEvent]()
    - [PracticeQuitEvent]()
    - [PracticeFinishEvent]()
+   - [PracticeSwitchEvent]()
+   - [PracticeChangeEvent]()
