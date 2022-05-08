@@ -1,6 +1,12 @@
 # Server date
 bwp_server_date
 
+# Playing count
+bwp_playing
+bwp_playing_bridging
+bwp_playing_mlg
+bwp_playing_fireballtntjumping
+
 # Statistics
 bwp_stats_bridging_blocks_30_none_straight  
 bwp_stats_bridging_blocks_50_none_straight  
