@@ -1,19 +1,18 @@
-# Welcome to the BedWars Practice wiki!
-Here you will find everything you'll need to setup the plugin and use the API!
+## Welcome to the BedWars Practice wiki!
+![](https://imgur.com/ZbV1dze.png)
 
-Supported server versions
- - 1.8.8 **(v1_8_R3)**
- - 1.12.2 **(v1_12_R1)**
- - 1.17.1 **(v1_17_R1)**
- - 1.18.2 **(v1_18_R2)**
- - 1.19 **(v1_19_R1)**
+# Categories
+  - [Main Features](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Main-Features)
+  - [Other Features](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Other-Features)
+  - [Commands](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Commands)
+  - [Plugin Requirements](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Plugin-Requirements)
+  - [Plugin Setup](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Plugin-Setup)
+  - [Terms & Conditions](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Terms-&-Conditions)
+  - [Demo Server](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Demo-Server)
 
-[Setup](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/BedWars-Practice-setup)
+# [Developer API](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Developer-API)
 
-Premade config
- - 1.8.8 - 1.12.2 configuration [DOWNLOAD](https://mega.nz/file/bRcnmYiT#ktZ9SILaUN3lJ6VMLg9VPISqwEU4dR6ARpxapJ2NWQE)
- - 1.17.1 - 1.19 configuration [DOWNLOAD](https://mega.nz/file/eUM1yQRK#Zx0_7GaAni8W3XL2IG4TZdnIwE3--IBC9hOUOSBO2hY)
+# Support
 
-[Placeholders list](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Placeholders-list)
-
-[API Documentation](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/BedWars-Practice-API)
+For any other questions or issues, you can join my Discord suport server:  
+[![](https://imgur.com/kQ4dPqN.png)](https://discord.gg/DAumHaxE2y)
