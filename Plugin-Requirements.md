@@ -9,6 +9,7 @@ Tested & Compatible server software:
   - [Spigot](https://www.spigotmc.org/wiki/buildtools/)
   - [Paper Spigot](https://papermc.io/downloads) _(Recommended for a better performance)_
   - _Forks may work, but not guaranteed_
+  - _Fox Spigot is not compatible_
 
 
 Java version:
