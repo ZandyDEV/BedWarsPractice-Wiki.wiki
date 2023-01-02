@@ -5,6 +5,9 @@ BedWars Practice 1.18.2 / 1.19.x configuration: [Download](https://mega.nz/file/
 
 [Preconfigured Setup Tutorial (Click here)](https://www.youtube.com/watch?v=6y61SfJGk3M&ab_channel=BedWarsPracticeSpigotPlugin)
 
+# Video Tutorial
+[BedWars Practice Setup Tutorial (Click here)](https://bit.ly/3BSNJXn)
+
 # Setup Tutorial
 ### Part 1
   - **How to setup the BedWars Practice Lobby**
@@ -57,10 +60,8 @@ Steps:
     **Bridging:**  
     - Go to the finishing island and set the positions _(similar to world edit cuboid regions)_.  
     - The cuboid must contain the location that once passed, marks the practice as finished.  
-
     **MLG:**  
     - Create a region in front of the spawning island and set the positions. _(Pay attention to the example to create the perfect configuration)_
-
     To set the position, use `/bwpa setup pos <1, 2, wand>`
     Execution example: `/bwpa setup pos 1`
 
