@@ -1,11 +1,11 @@
 ![](https://imgur.com/FLWD4ok.png)  
   - [Per-Player Language](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Per-Player-Language)
-  - [Scoreboard]
+  - Scoreboard
   - [Tablist & Chat Formatting](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Tablist-Chat-Formatting)
   - [Placeholders](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Placeholders)
   - [Languages](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Languages)
   - [Database](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Database)
-  - [Inventory Cache]
+  - Inventory Cache
   - [Cooldown](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Cooldown)
   - [Configurations](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Configurations)
   - [Developer API](https://github.com/ZandyDEV/BedWarsPractice-Wiki/wiki/Developer-API)
