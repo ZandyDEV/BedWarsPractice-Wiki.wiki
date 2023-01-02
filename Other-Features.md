@@ -1,0 +1,11 @@
+![](https://imgur.com/FLWD4ok.png)  
+  - [Per-Player Language]
+  - [Scoreboard]
+  - [Tablist & Chat Formatting]
+  - [Placeholders]
+  - [Languages]
+  - [Database]
+  - [Inventory Cache]
+  - [Cooldown]
+  - [Configurations]
+  - [Developer API]
