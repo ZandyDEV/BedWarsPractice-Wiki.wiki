@@ -13,6 +13,8 @@
     - `pos <1, 2, wand>` _(Select the containing blocks that should mark the finished state)_
     - `save` _(Unloads the schematic and saves the practice configuration)_
     - `quit` _(Leave the practice setup)_
+  - `/bwpa setNPC` _(Set Practice NPC)_
+  - `/bwpa deleteNPC` _(Delete Practice NPC)_
   - `/bwpa build` _(Allow building in lobby, for the executor)_
 
 **Permissions**
