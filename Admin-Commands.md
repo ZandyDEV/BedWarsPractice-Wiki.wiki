@@ -14,3 +14,7 @@
     - `save` _(Unloads the schematic and saves the practice configuration)_
     - `quit` _(Leave the practice setup)_
   - `/bwpa build` _(Allow building in lobby, for the executor)_
+
+**Permissions**
+  - `bedwarspractice.admin`
+  - `bedwarspractice.*`
